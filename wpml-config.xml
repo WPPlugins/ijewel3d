@@ -1,0 +1,16 @@
+<wpml-config>
+	<!-- WPML (and Polylang, which reads this file): a product's translation shows the original's 3D. The fields are
+	     copied from the original, and the matches keep the original's words (Ijewel_I18n reads a translation's values
+	     in them). -->
+	<custom-fields>
+		<custom-field action="copy">_ijewel_design</custom-field>
+		<custom-field action="copy">_ijewel_matches</custom-field>
+		<custom-field action="copy">_ijewel_configurator</custom-field>
+		<custom-field action="copy">_ijewel_revision</custom-field>
+		<custom-field action="copy">_ijewel_axes</custom-field>
+	</custom-fields>
+	<!-- The caption under the 3D, which shoppers read. -->
+	<admin-texts>
+		<key name="ijewel_3d_caption"/>
+	</admin-texts>
+</wpml-config>

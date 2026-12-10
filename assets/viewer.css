@@ -1,0 +1,211 @@
+/* iJewel 3D for WooCommerce. Loaded only on the page of a product with 3D or a configurator. */
+.ijv-host {
+  position: relative;
+}
+.ijv-open,
+.ijv-close {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  z-index: 20;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  box-sizing: border-box;
+  height: 44px;
+  min-width: 44px;
+  margin: 0;
+  padding: 0 16px;
+  border: 1px solid rgba(0, 0, 0, 0.25);
+  border-radius: 22px;
+  background: #fff;
+  color: #222;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  line-height: 1;
+  text-transform: none;
+  cursor: pointer;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+/* Themes style every button:hover and :focus (Storefront: a dark fill); these weigh more. */
+.ijv-open:hover, .ijv-open:focus, .ijv-open:active,
+.ijv-close:hover, .ijv-close:focus, .ijv-close:active {
+  border-color: #222;
+  background: #fff;
+  color: #222;
+}
+.ijv-open:focus-visible,
+.ijv-close:focus-visible {
+  outline: 2px solid #222;
+  outline-offset: 2px;
+}
+.ijv-open[hidden], .ijv-close[hidden] {
+  display: none;
+}
+.ijv-open svg {
+  width: 20px;
+  height: 20px;
+}
+/* The stage is a child of <body>, never of the gallery: a gallery that moves its items would reload the iframe. */
+.ijv-stage {
+  background: #fff;
+}
+.ijv-stage[hidden] {
+  display: none !important;
+}
+/* Warm: loaded over the photo before the click, invisible and deaf to the mouse. */
+.ijv-stage--warm { visibility: hidden; pointer-events: none; }
+.ijv-stage--inline {
+  position: fixed;
+  box-sizing: border-box;
+  overflow: hidden;
+  /* Above the gallery (WooCommerce's zoom button is 99), below a sticky header and the theme's drawers. */
+  z-index: var(--ijv-z-index, 100);
+}
+.ijv-stage--full {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483000;
+}
+.ijv-stage iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+.ijv-stage--full .ijv-close {
+  top: max(12px, env(safe-area-inset-top));
+  left: auto;
+  right: 12px;
+  padding: 0;
+  font-size: 26px;
+  font-weight: 400;
+}
+/* Setting "Try-On button": the 3D's "Try it on your hand" is at its top right, so the full screen's × goes to the left. */
+.ijv-stage--full.ijv-stage--tryon .ijv-close {
+  left: 12px;
+  right: auto;
+}
+.ijv-caption {
+  position: absolute;
+  left: 12px;
+  bottom: 12px;
+  margin: 0;
+  padding: 4px 10px;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.85);
+  color: #444;
+  font-size: 13px;
+  pointer-events: none;
+}
+.ijv-stage--full .ijv-caption {
+  bottom: max(12px, env(safe-area-inset-bottom));
+}
+html.ijv-lock,
+html.ijv-lock body {
+  overflow: hidden;
+}
+/* WooCommerce's zoom button has nothing to zoom while the 3D covers the photo. */
+html.ijv-inline .woocommerce-product-gallery__trigger {
+  visibility: hidden;
+}
+
+/* ---- A configurator product: the configurator in the gallery's place. ---- */
+.ijv-config-gallery {
+  opacity: 1 !important;
+}
+.ijv-config-stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1;
+  max-height: 80vh;
+  background: #fff;
+}
+.ijv-config-stage iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+/* Phones: taller than a square, so the ring is not small in a narrow column (settings: "3D height on phones"). */
+@media (max-width: 767.98px) {
+  .ijv-config-stage { aspect-ratio: 4 / 5; max-height: 75svh; }
+}
+
+/* As the iJewel configurator: it takes the full width of the product, with its own choices, price and Add to cart;
+   the theme's price and Add to cart give way, the title and text follow below. Themes set the gallery and summary
+   columns with specific selectors (Storefront: .single-product div.product .woocommerce-product-gallery; block themes:
+   columns), hence !important. */
+.ijewel-look-configurator .ijv-config-gallery,
+.ijewel-look-configurator div.product .ijv-config-gallery {
+  float: none !important;
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 0 1.5em !important;
+}
+.ijewel-look-configurator .ijv-config-stage {
+  aspect-ratio: auto;
+  height: clamp(560px, 80vh, 920px);
+  max-height: none;
+}
+.ijewel-look-configurator .ijv-config-gallery ~ .summary,
+.ijewel-look-configurator .ijv-config-gallery ~ .entry-summary {
+  float: none !important;
+  width: 100% !important;
+  max-width: 760px;
+}
+.ijewel-look-configurator .wp-block-columns:has(.ijv-config-gallery) {
+  flex-direction: column !important;
+}
+.ijewel-look-configurator .wp-block-columns:has(.ijv-config-gallery) > .wp-block-column,
+.ijewel-look-configurator .wp-block-woocommerce-product-image-gallery:has(.ijv-config-gallery) {
+  flex-basis: auto !important;
+  width: 100% !important;
+  max-width: none !important;
+}
+.ijewel-look-configurator .ijv-price,
+.ijewel-look-configurator .summary p.price,
+.ijewel-look-configurator .entry-summary p.price,
+.ijewel-look-configurator .wp-block-woocommerce-product-price,
+.ijewel-look-configurator form.cart {
+  display: none !important;
+}
+.ijv-whole__status { margin: 0 0 1em; font-size: 0.95em; min-height: 1.4em; }
+.ijv-whole__status[data-tone="error"] { color: #b42318; }
+@media (max-width: 767.98px) {
+  .ijewel-look-configurator .ijv-config-stage { height: max(560px, 90svh); }
+}
+
+/* ---- A configurator product in the theme's style (builder.js): the choices above the Add to cart. ---- */
+/* The Add to cart waits while the build has no price or a step is not chosen. */
+.ijv-unpriced .single_add_to_cart_button { opacity: 0.45; cursor: not-allowed; }
+/* The theme's font and colours: every colour is the text colour of where the choices sit. */
+.ijv-builder-box { margin: 0 0 20px; --ijv-line: color-mix(in srgb, currentColor 18%, transparent); }
+/* Themes style fieldsets (Storefront: a grey panel); the steps sit on the page. */
+.ijv-builder-box .ijv-axis { border: 0; padding: 0; margin: 0 0 18px; min-width: 0; background: none; }
+.ijv-builder-box .ijv-axis__label { padding: 0; margin: 0 0 8px; font-size: inherit; line-height: 1.4; float: none; background: none; }
+.ijv-builder-box .ijv-axis__label span { opacity: 0.7; }
+.ijv-builder-box .ijv-axis__options { display: flex; flex-wrap: wrap; gap: 8px; }
+.ijv-builder-box .ijv-tile {
+  box-sizing: border-box; display: inline-flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px;
+  min-width: 72px; min-height: 0; width: auto; margin: 0; padding: 10px 10px 8px; border: 1px solid var(--ijv-line); border-radius: 8px;
+  font: inherit; font-size: 0.85em; line-height: 1.2; letter-spacing: inherit; text-transform: none; box-shadow: none; cursor: pointer;
+  color: inherit; background: transparent; transition: border-color 0.15s, box-shadow 0.15s;
+}
+.ijv-builder-box .ijv-tile--text { min-height: 44px; padding: 8px 14px; font-size: 0.95em; }
+.ijv-builder-box .ijv-tile:hover,
+.ijv-builder-box .ijv-tile:focus { border-color: color-mix(in srgb, currentColor 45%, transparent); background: transparent; color: inherit; }
+.ijv-builder-box .ijv-tile.is-on { border-color: currentColor; box-shadow: inset 0 0 0 1px currentColor; }
+.ijv-builder-box .ijv-tile__icon { width: 40px; height: 40px; object-fit: contain; display: block; }
+.ijv-builder-box .ijv-tile__swatch { width: 28px; height: 28px; margin: 6px; border-radius: 50%; display: block; background: color-mix(in srgb, currentColor 12%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, currentColor 15%, transparent); }
+.ijv-builder-box .ijv-tile span { white-space: nowrap; }
+.ijv-builder-box .is-off { opacity: 0.35; cursor: not-allowed; }
+.ijv-builder-box .ijv-axis.is-missing .ijv-axis__label span { color: #b42318; }
+.ijv-builder-box .ijv-builder__price { font-size: 1.25em; margin: 4px 0 0; min-height: 1.2em; }
+.ijv-builder-box.ijv-theme-price .ijv-builder__price { display: none; }
+.ijv-builder-box .ijv-builder__price:empty, .ijv-builder-box .ijv-builder__note:empty { display: none; }
+.ijv-builder-box .ijv-builder__note { font-size: 0.9em; opacity: 0.75; margin: 6px 0 0; }
+.ijv-builder-box .ijv-retry { font: inherit; font-size: 0.9em; line-height: 1; margin: 8px 0 0; padding: 8px 14px; border: 1px solid currentColor; border-radius: 999px; background: transparent; color: inherit; cursor: pointer; min-height: 0; width: auto; }

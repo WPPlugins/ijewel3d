@@ -1,0 +1,709 @@
+# Copyright (C) 2026 iJewel3D
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: iJewel3D 1.0.3\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/ijewel3d\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-30T11:10:27+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: ijewel3d\n"
+
+#. Plugin Name of the plugin
+#. Author of the plugin
+#: ijewel3d.php
+msgid "iJewel3D"
+msgstr ""
+
+#. Description of the plugin
+#: ijewel3d.php
+msgid "Your iJewel designs in 3D on your WooCommerce products, following the variation the shopper picks, and your iJewel configurators sold at the price iJewel gives for each build."
+msgstr ""
+
+#. Author URI of the plugin
+#: ijewel3d.php
+msgid "https://ijewel3d.com"
+msgstr ""
+
+#: ijewel3d.php:63
+#: includes/class-ijewel-admin.php:56
+#: includes/class-ijewel-admin.php:343
+#: includes/class-ijewel-product-tab.php:38
+#: includes/class-ijewel-settings.php:107
+msgid "iJewel 3D"
+msgstr ""
+
+#: includes/class-ijewel-admin.php:90
+msgid "Sign in"
+msgstr ""
+
+#: includes/class-ijewel-admin.php:91
+msgid "Sign out"
+msgstr ""
+
+#: includes/class-ijewel-admin.php:92
+msgid "Signed in"
+msgstr ""
+
+#: includes/class-ijewel-admin.php:93
+msgid "Email"
+msgstr ""
+
+#: includes/class-ijewel-admin.php:94
+msgid "Password"
+msgstr ""
+
+#: includes/class-ijewel-admin.php:95
+msgid "Sign in to the iJewel account that holds your 3D designs and configurators."
+msgstr ""
+
+#: includes/class-ijewel-admin.php:96
+msgid "Forgot password?"
+msgstr ""
+
+#: includes/class-ijewel-admin.php:97
+msgid "No account yet? Make one"
+msgstr ""
+
+#: includes/class-ijewel-admin.php:98
+msgid "Signed up with Google? Set a password with \"Forgot password?\" first."
+msgstr ""
+
+#: includes/class-ijewel-admin.php:99
+msgid "Sign in to your iJewel account in Products › iJewel 3D to list its designs."
+msgstr ""
+
+#: includes/class-ijewel-admin.php:100
+msgid "Open iJewel"
+msgstr ""
+
+#: includes/class-ijewel-admin.php:104
+msgid "Reading the design…"
+msgstr ""
+
+#: includes/class-ijewel-admin.php:105
+msgid "Shoppers cannot open this design: share it as \"Anyone with the link\" in iJewel, then choose it again."
+msgstr ""
+
+#: includes/class-ijewel-admin.php:106
+msgid "Shoppers cannot open this design: share it as \"Anyone with the link\" in iJewel."
+msgstr ""
+
+#: includes/class-ijewel-admin.php:107
+msgid "This product has no attributes for its variations: the 3D shows the design as it is. To follow a metal or a stone, add the attributes and variations, Update, then match them here."
+msgstr ""
+
+#: includes/class-ijewel-admin.php:108
+msgid "This design has no material variations, so the 3D cannot follow the options. Add them in iJewel, or choose another design."
+msgstr ""
+
+#: includes/class-ijewel-admin.php:109
+msgid "The 3D cannot follow a value with & or =. Rename it."
+msgstr ""
+
+#: includes/class-ijewel-admin.php:110
+msgid "Not shown in 3D"
+msgstr ""
+
+#: includes/class-ijewel-admin.php:111
+msgid "Attribute"
+msgstr ""
+
+#: includes/class-ijewel-admin.php:112
+msgid "Value"
+msgstr ""
+
+#: includes/class-ijewel-admin.php:113
+msgid "Material in the 3D"
+msgstr ""
+
+#: includes/class-ijewel-admin.php:114
+msgid "Choose a design from your iJewel account."
+msgstr ""
+
+#: includes/class-ijewel-admin.php:115
+msgid "On your store: shoppers see the 3D on this product."
+msgstr ""
+
+#: includes/class-ijewel-admin.php:116
+msgid "Not on your store until you Update the product."
+msgstr ""
+
+#: includes/class-ijewel-admin.php:117
+msgid "Your iJewel Drive"
+msgstr ""
+
+#: includes/class-ijewel-admin.php:118
+msgid "Folder"
+msgstr ""
+
+#: includes/class-ijewel-admin.php:119
+msgid "Open"
+msgstr ""
+
+#: includes/class-ijewel-admin.php:120
+msgid "Not shared yet"
+msgstr ""
+
+#: includes/class-ijewel-admin.php:121
+msgid "No 3D file in this folder."
+msgstr ""
+
+#. translators: %s: link to Products › iJewel 3D
+#: includes/class-ijewel-admin.php:140
+#, php-format
+msgid "iJewel 3D: sign in to your iJewel account to show its designs in 3D on your products and sell its configurators. %s"
+msgstr ""
+
+#: includes/class-ijewel-admin.php:141
+msgid "Sign in to iJewel"
+msgstr ""
+
+#: includes/class-ijewel-admin.php:164
+msgid "You cannot change the iJewel settings of this store."
+msgstr ""
+
+#: includes/class-ijewel-admin.php:191
+#: includes/class-ijewel-admin.php:221
+msgid "This configurator is not published, or not shared as \"Anyone with the link\", in iJewel."
+msgstr ""
+
+#: includes/class-ijewel-admin.php:226
+msgid "Build your own ring in 3D: choose the setting, the metal and the stone, and see it from every angle. The price follows your choices."
+msgstr ""
+
+#. translators: %s: product name
+#: includes/class-ijewel-admin.php:244
+#, php-format
+msgid "\"%s\" is in your products as a draft. Its configurator has no price list in iJewel: set the product's price, then publish it."
+msgstr ""
+
+#. translators: %s: product name
+#: includes/class-ijewel-admin.php:249
+#, php-format
+msgid "\"%s\" is in your products as a draft. Publish it to sell it."
+msgstr ""
+
+#: includes/class-ijewel-admin.php:304
+msgid "This product has no configurator."
+msgstr ""
+
+#: includes/class-ijewel-admin.php:309
+msgid "This configurator is not published in iJewel."
+msgstr ""
+
+#. translators: %s: product name
+#: includes/class-ijewel-admin.php:320
+#, php-format
+msgid "\"%s\" is up to date with iJewel."
+msgstr ""
+
+#: includes/class-ijewel-admin.php:348
+msgid "Your iJewel account"
+msgstr ""
+
+#: includes/class-ijewel-admin.php:349
+msgid "Products with 3D"
+msgstr ""
+
+#. translators: %s: number of products
+#: includes/class-ijewel-admin.php:356
+#, php-format
+msgid "All %s products with 3D"
+msgstr ""
+
+#: includes/class-ijewel-admin.php:361
+msgid "No product has 3D yet."
+msgstr ""
+
+#: includes/class-ijewel-admin.php:363
+msgid "Add 3D on a product: its iJewel 3D tab, under Product data. Many at once: in All Products, select them, then Bulk actions › Match 3D designs."
+msgstr ""
+
+#: includes/class-ijewel-admin.php:365
+#: includes/class-ijewel-settings.php:190
+msgid "Configurators"
+msgstr ""
+
+#: includes/class-ijewel-admin.php:366
+msgid "Settings of the 3D view and the configurators"
+msgstr ""
+
+#: includes/class-ijewel-admin.php:378
+#: includes/class-ijewel-match.php:189
+#: includes/class-ijewel-products-list.php:58
+msgid "Configurator"
+msgstr ""
+
+#: includes/class-ijewel-admin.php:379
+#: includes/class-ijewel-products-list.php:60
+msgid "3D, follows options"
+msgstr ""
+
+#: includes/class-ijewel-admin.php:379
+#: includes/class-ijewel-products-list.php:40
+#: includes/class-ijewel-products-list.php:43
+#: includes/class-ijewel-products-list.php:60
+#: includes/class-ijewel-storefront.php:268
+msgid "3D"
+msgstr ""
+
+#: includes/class-ijewel-admin.php:385
+msgid "Published"
+msgstr ""
+
+#: includes/class-ijewel-admin.php:385
+msgid "Draft"
+msgstr ""
+
+#: includes/class-ijewel-admin.php:386
+msgid "Edit"
+msgstr ""
+
+#: includes/class-ijewel-admin.php:387
+#: includes/class-ijewel-admin.php:434
+msgid "View on store"
+msgstr ""
+
+#: includes/class-ijewel-admin.php:398
+#: includes/class-ijewel-match.php:145
+#: includes/class-ijewel-product-tab.php:151
+msgid "Reload the page and try again."
+msgstr ""
+
+#: includes/class-ijewel-admin.php:416
+msgid "No configurator in your iJewel account yet. Make one in iJewel (Configurators), publish it and share it as \"Anyone with the link\", then come back."
+msgstr ""
+
+#: includes/class-ijewel-admin.php:420
+msgid "Wedding band builders cannot be sold in the store yet: coming in a later version"
+msgstr ""
+
+#: includes/class-ijewel-admin.php:421
+msgid "Share it as \"Anyone with the link\" in iJewel first"
+msgstr ""
+
+#: includes/class-ijewel-admin.php:422
+msgid "Publish it in iJewel first"
+msgstr ""
+
+#: includes/class-ijewel-admin.php:423
+msgid "Priced from your iJewel price list"
+msgstr ""
+
+#: includes/class-ijewel-admin.php:423
+msgid "No price list: sold at the product price"
+msgstr ""
+
+#: includes/class-ijewel-admin.php:431
+msgid "Draft: publish it to sell it"
+msgstr ""
+
+#: includes/class-ijewel-admin.php:438
+msgid "Changed in iJewel"
+msgstr ""
+
+#: includes/class-ijewel-admin.php:441
+msgid "Update"
+msgstr ""
+
+#: includes/class-ijewel-admin.php:448
+msgid "Add to store"
+msgstr ""
+
+#: includes/class-ijewel-admin.php:450
+#: includes/class-ijewel-cart.php:517
+#: includes/class-ijewel-product-tab.php:118
+msgid "Open in iJewel"
+msgstr ""
+
+#. translators: %s: product links
+#: includes/class-ijewel-admin.php:475
+#, php-format
+msgid "Shoppers cannot order %s: the configurator is not published and shared in your iJewel account. Publish and share it in iJewel, or delete the product."
+msgstr ""
+
+#: includes/class-ijewel-cart.php:74
+msgid "Please build your ring in the configurator, then add it to the cart."
+msgstr ""
+
+#: includes/class-ijewel-cart.php:76
+msgid "The configurator was updated. Please build your ring again."
+msgstr ""
+
+#: includes/class-ijewel-cart.php:78
+msgid "This ring could not be read. Please build it again."
+msgstr ""
+
+#: includes/class-ijewel-cart.php:80
+msgid "Price on request. Please contact us to order this design."
+msgstr ""
+
+#: includes/class-ijewel-cart.php:82
+msgid "This item is priced in another currency than this shop. Please contact us."
+msgstr ""
+
+#: includes/class-ijewel-cart.php:85
+msgid "This item cannot be priced right now. Please try again in a moment, or contact us."
+msgstr ""
+
+#: includes/class-ijewel-cart.php:87
+msgid "The price could not be checked right now. Please try again in a moment."
+msgstr ""
+
+#: includes/class-ijewel-cart.php:89
+msgid "This item cannot be ordered online right now. Please contact us."
+msgstr ""
+
+#. translators: 1: product name, 2: the new price
+#: includes/class-ijewel-cart.php:418
+#, php-format
+msgid "The price of %1$s is now %2$s. Please check your order."
+msgstr ""
+
+#. translators: 1: product name, 2: the reason
+#: includes/class-ijewel-cart.php:438
+#, php-format
+msgid "%1$s was removed from your cart: %2$s"
+msgstr ""
+
+#: includes/class-ijewel-cart.php:455
+#: includes/class-ijewel-cart.php:483
+msgid "Build"
+msgstr ""
+
+#: includes/class-ijewel-cart.php:461
+#: includes/class-ijewel-cart.php:486
+#: includes/class-ijewel-match.php:213
+msgid "SKU"
+msgstr ""
+
+#: includes/class-ijewel-configurator.php:45
+msgid "iJewel configurator"
+msgstr ""
+
+#: includes/class-ijewel-match.php:38
+#: includes/class-ijewel-match.php:137
+msgid "Match 3D designs"
+msgstr ""
+
+#: includes/class-ijewel-match.php:181
+msgid "A design is guessed for each product without 3D, by its SKU, slug and name. Change what is wrong, then Save. Only designs shared as \"Anyone with the link\" can be chosen: shoppers cannot open the others."
+msgstr ""
+
+#: includes/class-ijewel-match.php:184
+msgid "Product"
+msgstr ""
+
+#: includes/class-ijewel-match.php:184
+msgid "Design"
+msgstr ""
+
+#: includes/class-ijewel-match.php:189
+msgid "Its 3D is its configurator."
+msgstr ""
+
+#: includes/class-ijewel-match.php:203
+msgid "Has 3D now"
+msgstr ""
+
+#: includes/class-ijewel-match.php:203
+msgid "No 3D yet"
+msgstr ""
+
+#: includes/class-ijewel-match.php:204
+msgid "Keep its 3D"
+msgstr ""
+
+#: includes/class-ijewel-match.php:204
+msgid "No design"
+msgstr ""
+
+#: includes/class-ijewel-match.php:206
+msgid "(not shared: share it in iJewel first)"
+msgstr ""
+
+#: includes/class-ijewel-match.php:210
+msgid "Has 3D"
+msgstr ""
+
+#: includes/class-ijewel-match.php:214
+msgid "slug"
+msgstr ""
+
+#: includes/class-ijewel-match.php:215
+msgid "name"
+msgstr ""
+
+#. translators: %s: SKU, slug or name
+#: includes/class-ijewel-match.php:220
+#, php-format
+msgid "By %s"
+msgstr ""
+
+#. translators: %s: SKU, slug or name
+#: includes/class-ijewel-match.php:220
+#, php-format
+msgid "Likely, by %s"
+msgstr ""
+
+#: includes/class-ijewel-match.php:225
+msgid "Not matched"
+msgstr ""
+
+#: includes/class-ijewel-match.php:229
+msgid "Save"
+msgstr ""
+
+#: includes/class-ijewel-match.php:229
+msgid "Back to products"
+msgstr ""
+
+#: includes/class-ijewel-match.php:237
+msgid "You cannot edit products."
+msgstr ""
+
+#. translators: %s: link to the original product
+#: includes/class-ijewel-product-tab.php:58
+#, php-format
+msgid "This product is a translation. Its 3D comes from the original product, %s: choose the design and match the values there."
+msgstr ""
+
+#: includes/class-ijewel-product-tab.php:94
+#: includes/class-ijewel-product-tab.php:100
+msgid "Choose a design"
+msgstr ""
+
+#: includes/class-ijewel-product-tab.php:95
+msgid "Remove 3D"
+msgstr ""
+
+#: includes/class-ijewel-product-tab.php:96
+msgid "3D preview"
+msgstr ""
+
+#: includes/class-ijewel-product-tab.php:100
+msgid "Close"
+msgstr ""
+
+#. translators: %s: configurator name
+#: includes/class-ijewel-product-tab.php:116
+#, php-format
+msgid "Shoppers build this product in the iJewel configurator %s, and iJewel prices each build."
+msgstr ""
+
+#: includes/class-ijewel-product-tab.php:120
+msgid "This product has no configurator yet."
+msgstr ""
+
+#. translators: %s: link to Products › iJewel 3D
+#: includes/class-ijewel-product-tab.php:124
+#, php-format
+msgid "Configurator products are made and updated from your iJewel configurators on %s. The price above is the default build's; the cart shows the price of the ring the shopper built."
+msgstr ""
+
+#: includes/class-ijewel-product-tab.php:125
+#: includes/class-ijewel-settings.php:130
+msgid "Products › iJewel 3D"
+msgstr ""
+
+#: includes/class-ijewel-products-list.php:75
+msgid "Filter by 3D"
+msgstr ""
+
+#: includes/class-ijewel-products-list.php:77
+msgid "With 3D"
+msgstr ""
+
+#: includes/class-ijewel-products-list.php:78
+msgid "Without 3D"
+msgstr ""
+
+#: includes/class-ijewel-settings.php:126
+msgid "The 3D view"
+msgstr ""
+
+#. translators: %s: link to Products › iJewel 3D
+#: includes/class-ijewel-settings.php:129
+#, php-format
+msgid "For every product with a design from iJewel. Your iJewel account and its configurators are on %s."
+msgstr ""
+
+#: includes/class-ijewel-settings.php:136
+msgid "Buttons"
+msgstr ""
+
+#: includes/class-ijewel-settings.php:137
+msgid "Show the 3D view's buttons: quality, reset view, rotate, zoom, full screen"
+msgstr ""
+
+#: includes/class-ijewel-settings.php:143
+msgid "Material panel"
+msgstr ""
+
+#: includes/class-ijewel-settings.php:144
+msgid "Show the 3D's own material choices beside the product's options. A choice in either changes the other."
+msgstr ""
+
+#: includes/class-ijewel-settings.php:150
+msgid "Load in the background"
+msgstr ""
+
+#: includes/class-ijewel-settings.php:151
+msgid "Recommended. Once the page has loaded, the 3D loads hidden behind the photo, so a click shows it at once. Not on phones, nor when the browser asks to save data. Off: the 3D loads on the click."
+msgstr ""
+
+#: includes/class-ijewel-settings.php:157
+msgid "Show the 3D first"
+msgstr ""
+
+#: includes/class-ijewel-settings.php:158
+msgid "The page opens with the photo, for search engines and a fast page. Once the page has loaded, the 3D loads behind the photo and takes its place when it is ready; the shopper's \"Photo\" button goes back. On desktop: on phones the photo stays, with the 3D button. Off: the 3D shows when the shopper clicks 3D."
+msgstr ""
+
+#: includes/class-ijewel-settings.php:164
+msgid "Try-On button"
+msgstr ""
+
+#: includes/class-ijewel-settings.php:165
+msgid "Show \"Try it on your hand\" on 3D products: a large button over the 3D of a design with Try-On, as on ring configurators. The small Try-On button in the side bar stays."
+msgstr ""
+
+#: includes/class-ijewel-settings.php:171
+msgid "Caption in the 3D view"
+msgstr ""
+
+#: includes/class-ijewel-settings.php:172
+msgid "For example: Shown in 18k yellow gold"
+msgstr ""
+
+#: includes/class-ijewel-settings.php:178
+msgid "Full screen below"
+msgstr ""
+
+#: includes/class-ijewel-settings.php:179
+msgid "px. On a narrower screen the 3D opens full screen."
+msgstr ""
+
+#: includes/class-ijewel-settings.php:195
+msgid "Look on your store"
+msgstr ""
+
+#: includes/class-ijewel-settings.php:197
+msgid "Your theme's style: the choices in your theme's look, beside your Add to cart"
+msgstr ""
+
+#: includes/class-ijewel-settings.php:198
+msgid "iJewel configurator: as you made it in iJewel"
+msgstr ""
+
+#: includes/class-ijewel-settings.php:205
+msgid "3D height"
+msgstr ""
+
+#: includes/class-ijewel-settings.php:206
+msgid "For example 600px or 70vh. Empty: automatic (in your theme's style, a square as wide as the photo column)."
+msgstr ""
+
+#: includes/class-ijewel-settings.php:207
+#: includes/class-ijewel-settings.php:216
+msgid "Automatic"
+msgstr ""
+
+#: includes/class-ijewel-settings.php:214
+msgid "3D height on phones"
+msgstr ""
+
+#: includes/class-ijewel-settings.php:215
+msgid "On screens narrower than 768px. For example 480px or 70vh. Empty: automatic (taller than wide, 4:5)."
+msgstr ""
+
+#: includes/class-ijewel-settings.php:227
+msgid "Advanced"
+msgstr ""
+
+#: includes/class-ijewel-settings.php:232
+msgid "iJewel workspace"
+msgstr ""
+
+#: includes/class-ijewel-settings.php:233
+msgid "drive for iJewel Drive, or your company's own iJewel workspace. Change it only before you sign in."
+msgstr ""
+
+#: includes/class-ijewel-storefront.php:94
+msgid "Try it on your hand"
+msgstr ""
+
+#: includes/class-ijewel-storefront.php:95
+msgid "Starting…"
+msgstr ""
+
+#: includes/class-ijewel-storefront.php:96
+msgid "Stop try-on"
+msgstr ""
+
+#: includes/class-ijewel-storefront.php:267
+msgid "View in 3D"
+msgstr ""
+
+#: includes/class-ijewel-storefront.php:269
+msgid "Photo"
+msgstr ""
+
+#: includes/class-ijewel-storefront.php:270
+msgid "Close 3D view"
+msgstr ""
+
+#: includes/class-ijewel-storefront.php:271
+msgid "Interactive 3D view of the product"
+msgstr ""
+
+#: includes/class-ijewel-storefront.php:272
+#: includes/class-ijewel-storefront.php:398
+msgid "Choose"
+msgstr ""
+
+#. translators: %s: the name of a configurator step, such as Metal
+#: includes/class-ijewel-storefront.php:274
+#, php-format
+msgid "Please choose %s first."
+msgstr ""
+
+#: includes/class-ijewel-storefront.php:276
+msgid "Try again"
+msgstr ""
+
+#: includes/class-ijewel-storefront.php:279
+msgid "Not available with the other choices"
+msgstr ""
+
+#: includes/class-ijewel-storefront.php:280
+msgid "Also changed, so it can be made:"
+msgstr ""
+
+#: includes/class-ijewel-storefront.php:281
+msgid "Adding to your cart…"
+msgstr ""
+
+#: includes/class-ijewel-storefront.php:282
+msgid "This item could not be added to the cart. Please try again."
+msgstr ""
+
+#: includes/class-wc-product-ijewel-configurator.php:53
+msgid "Customize"
+msgstr ""
+
+#: includes/class-wc-product-ijewel-configurator.php:53
+msgid "Read more"
+msgstr ""
+
+#. translators: %s: product name
+#: includes/class-wc-product-ijewel-configurator.php:63
+#, php-format
+msgid "Customize &ldquo;%s&rdquo;"
+msgstr ""
